@@ -1,0 +1,16 @@
+```python
+import random
+
+def random_numbers():
+    numbers = [random.randint(1, 100) for _ in range(10)]
+    return numbers
+
+def calculate_sum(numbers):
+    return sum(numbers)
+
+random_nums = random_numbers()
+total_sum = calculate_sum(random_nums)
+
+print("Random numbers:", random_nums)
+print("Total sum:", total_sum)
+```
